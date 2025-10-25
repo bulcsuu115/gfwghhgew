@@ -1,0 +1,26 @@
+LABIRINTUS ELLENŐRZÉS - 8x8 pálya
+
+Start: (0,0) → Cél: (7,7)
+
+ÚTVONAL ELLENŐRZÉS:
+==================
+
+(0,0): right:false, bottom:true
+1. JOBB → (1,0) ✓
+
+(1,0): right:true, bottom:false
+2. LE → (1,1) ✓
+
+(1,1): right:false, bottom:false
+3. LE → (1,2) ✓
+
+(1,2): right:false, bottom:true
+4. JOBB → (2,2) ✓
+
+(2,2): top:false, right:true, bottom:false
+5. FEL → (2,1) ✓
+
+(2,1): right:true, bottom:true
+6. JOBB → (3,1) ??? Van fal jobbra! ❌ HIBA!
+
+PROBLÉMA TALÁLVA!
